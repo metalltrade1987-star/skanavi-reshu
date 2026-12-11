@@ -1,5 +1,7 @@
 # Сканави.решу
 
+[![Repo](https://img.shields.io/badge/GitHub-skanavi--reshu-181717?logo=github)](https://github.com/metalltrade1987-star/skanavi-reshu)
+
 Сайт с авторскими задачами **в стиле классического сборника М. И. Сканави** и полными
 пошаговыми решениями, написанными понятным школьнику языком.
 
