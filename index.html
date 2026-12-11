@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Сканави: задачи с подробными решениями</title>
+  <meta name="description" content="Авторские задачи в стиле сборника М. И. Сканави с подробными решениями и объяснениями для школьников.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Сканави.решу — задачи с подробными решениями">
+  <meta property="og:description" content="Авторские задачи в стиле сборника М. И. Сканави с пошаговыми решениями и объяснениями для школьников.">
+  <meta property="og:image" content="screenshots/home-light.png">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+  <link rel="stylesheet" href="css/style.css?v=2">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+
+  <!-- База задач: каждый файл добавляет свою тему -->
+  <script defer src="data/topics/01-chisla.js"></script>
+  <script defer src="data/topics/02-protsenty-i-tekstovye.js"></script>
+  <script defer src="data/topics/03-algebraicheskie-drobi.js"></script>
+  <script defer src="data/topics/04-ravneniya-i-nravenstva.js"></script>
+  <script defer src="data/topics/05-stepeni-i-korni.js"></script>
+  <script defer src="data/topics/06-logarifmy.js"></script>
+  <script defer src="data/topics/07-trigonometriya.js"></script>
+  <script defer src="data/topics/08-planimetriya.js"></script>
+
+  <script defer src="js/app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="logo" href="#/" title="На главную">
+        <span class="logo-mark">&sum;</span>
+        <span class="logo-text">Сканави<b>.решу</b></span>
+      </a>
+      <form class="search-form" id="search-form" role="search">
+        <input type="search" id="search-input" placeholder="Поиск задач…" autocomplete="off" aria-label="Поиск задач">
+      </form>
+      <button class="icon-btn" id="theme-toggle" type="button" title="Переключить тему" aria-label="Переключить тему">🌙</button>
+    </div>
+  </header>
+
+  <div id="katex-warning" class="katex-warning" hidden>
+    ⚠ Не удалось загрузить KaTeX (нужен интернет). Текст решений виден, но формулы могут отображаться как код.
+  </div>
+
+  <main id="app" class="container"></main>
+
+  <footer class="footer container">
+    <p>Авторские задачи в стиле классического сборника М.&nbsp;И.&nbsp;Сканави. Все решения написаны с нуля — шаг за шагом, понятным школьнику.</p>
+    <p>Коллекция растёт: новые темы и задачи добавляются постепенно. Структура проекта описана в README.md.</p>
+  </footer>
+</body>
+</html>
